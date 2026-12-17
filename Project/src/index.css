@@ -1,0 +1,546 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Cairo:wght@400;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --b-cyan: #00e4dd;
+  --b-blue: #0070f8;
+  --b-ink: #061020;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+:root,
+[data-theme="light"] {
+  --app-bg: linear-gradient(135deg, #f7fbf7 0%, #f1f7f2 50%, #edf5ef 100%);
+  --app-ink: #102317;
+  --surface: #ffffff;
+  --surface-soft: #f6fbf7;
+  --border: #d8e7db;
+  --muted: #5f7263;
+  --brand: #4E944F;
+  --brand-2: #83BD75;
+  --brand-ink: #2f6f35;
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --app-bg: linear-gradient(160deg, #141414 0%, #1a1a1a 55%, #141414 100%);
+  --app-ink: #e8e8e8;
+  --surface: #1f1f1f;
+  --surface-soft: #262626;
+  --border: #3a3a3a;
+  --muted: #a3a3a3;
+  --brand: #83BD75;
+  --brand-2: #4E944F;
+  --brand-ink: #cfe8ca;
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  background: var(--app-bg);
+  color: var(--app-ink);
+  font-family: "Inter", "Cairo", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+}
+
+h1, h2, h3, h4 {
+  font-family: "Space Grotesk", "Cairo", sans-serif;
+  letter-spacing: -0.02em;
+}
+
+::selection {
+  background: #00e4dd;
+  color: #061020;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+/* ---------------------------------- */
+/* Scrollbars (right side / logical)   */
+/* ---------------------------------- */
+html,
+body {
+  overflow-y: auto;
+  scrollbar-gutter: stable;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #83BD75 transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  border-radius: 999px;
+  border: 3px solid transparent;
+  background-clip: padding-box;
+  background-image: linear-gradient(180deg, #4E944F, #83BD75);
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background-image: linear-gradient(180deg, #4fa3e3, #3fc0b4);
+}
+
+/* ---------------------------------- */
+/* Surfaces                            */
+/* ---------------------------------- */
+.ui-card {
+  background: #ffffff;
+  border: 1px solid #e6eef7;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px -14px rgba(2, 32, 71, 0.22);
+}
+
+.ui-card-soft {
+  background: rgba(255, 255, 255, 0.74);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  border-radius: 20px;
+  backdrop-filter: blur(14px);
+  box-shadow: 0 22px 48px -26px rgba(2, 32, 71, 0.35);
+}
+
+.ui-scroll {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+/* ---------------------------------- */
+/* Buttons                             */
+/* ---------------------------------- */
+.ui-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  border-radius: 12px;
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: #ffffff;
+  background-image: linear-gradient(135deg, #4E944F 0%, #83BD75 100%);
+  box-shadow: 0 10px 20px -14px rgba(78,148,79, 0.65);
+  transition: transform 0.18s ease, box-shadow 0.18s ease, filter 0.18s ease;
+}
+
+.ui-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 14px 24px -14px rgba(78,148,79, 0.7);
+  filter: saturate(1.06);
+}
+
+.ui-btn:active {
+  transform: translateY(0) scale(0.98);
+}
+
+.ui-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.ui-btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border: 1px solid #dbe7f3;
+  background: #ffffff;
+  color: #334155;
+  border-radius: 12px;
+  padding: 0.45rem 0.9rem;
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.ui-btn-ghost:hover {
+  border-color: #4E944F;
+  color: #3d7a3e;
+  background: #f4f9fd;
+  transform: translateY(-1px);
+}
+
+/* ---------------------------------- */
+/* Form controls                       */
+/* ---------------------------------- */
+input,
+select,
+textarea {
+  direction: inherit;
+  text-align: start;
+}
+
+.ui-input.input,
+.ui-input {
+  width: 100%;
+  border: 1px solid #dbe7f3;
+  border-radius: 10px;
+  background: #f8fbff;
+  padding: 0.5rem 0.75rem;
+  color: #0f172a;
+  font-size: 0.875rem;
+  box-shadow: none;
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease,
+    background 0.15s ease;
+}
+
+.ui-input.input:focus,
+.ui-input:focus {
+  border-color: #4E944F;
+  background: #ffffff;
+  box-shadow: 0 0 0 4px rgba(78,148,79, 0.16);
+}
+
+.ui-input.input::placeholder,
+.ui-input::placeholder {
+  color: #94a3b8;
+}
+
+/* Ant Design select */
+.ui-select.ant-select {
+  width: 100%;
+}
+
+.ui-select .ant-select-selector {
+  min-height: 38px !important;
+  display: flex !important;
+  align-items: center !important;
+  padding: 0 0.65rem !important;
+  border-radius: 10px !important;
+  border-color: #dbe7f3 !important;
+  background: #f8fbff !important;
+  box-shadow: none !important;
+}
+
+.ui-select.ant-select-focused .ant-select-selector,
+.ui-select.ant-select:hover .ant-select-selector {
+  border-color: #4E944F !important;
+}
+
+.ui-select.ant-select-focused .ant-select-selector {
+  box-shadow: 0 0 0 4px rgba(78,148,79, 0.16) !important;
+}
+
+/* ---------------------------------- */
+/* Motion helpers                      */
+/* ---------------------------------- */
+@keyframes ui-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.ui-float {
+  animation: ui-float 6s ease-in-out infinite;
+}
+
+/* ---------------------------------- */
+/* Admin content surface               */
+/* ---------------------------------- */
+.admin-surface {
+  color: #0f172a;
+  direction: inherit;
+  text-align: start;
+}
+
+.admin-surface h1,
+.admin-surface h2,
+.admin-surface h3 {
+  color: #0b2942;
+  letter-spacing: -0.01em;
+}
+
+.admin-surface p,
+.admin-surface span,
+.admin-surface label {
+  color: inherit;
+}
+
+/* Legacy light inputs get the same rounded look */
+.admin-surface .inputDesign-2,
+.admin-surface input[type="text"],
+.admin-surface input[type="number"],
+.admin-surface input[type="date"],
+.admin-surface input[type="email"],
+.admin-surface input[type="password"],
+.admin-surface input[type="time"],
+.admin-surface select,
+.admin-surface textarea {
+  border: 1px solid #dbe7f3;
+  border-radius: 12px;
+  background: #f8fbff;
+  color: #0f172a;
+  padding: 0.5rem 0.75rem;
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease,
+    background 0.15s ease;
+}
+
+.admin-surface .inputDesign-2:focus,
+.admin-surface input:focus,
+.admin-surface select:focus,
+.admin-surface textarea:focus {
+  border-color: #4E944F;
+  background: #ffffff;
+  box-shadow: 0 0 0 4px rgba(78,148,79, 0.16);
+}
+
+/* Ant Design controls */
+.admin-surface .ant-select:not(.ant-select-customize-input)
+  .ant-select-selector,
+.admin-surface .ant-picker {
+  min-height: 38px;
+  display: flex;
+  align-items: center;
+  border-radius: 10px !important;
+  border-color: #dbe7f3 !important;
+  background: #f8fbff !important;
+  box-shadow: none !important;
+}
+
+.admin-surface .ant-select-focused:not(.ant-select-disabled).ant-select:not(
+    .ant-select-customize-input
+  )
+  .ant-select-selector {
+  border-color: #4E944F !important;
+  box-shadow: 0 0 0 4px rgba(78,148,79, 0.16) !important;
+}
+
+.admin-surface .ant-btn {
+  border-radius: 10px;
+  font-weight: 700;
+}
+
+.admin-surface .ant-btn-primary {
+  border: none;
+  background-image: linear-gradient(135deg, #4E944F 0%, #83BD75 100%);
+  box-shadow: 0 10px 20px -14px rgba(78,148,79, 0.55);
+}
+
+.admin-surface .ant-btn-primary:not(:disabled):hover {
+  filter: saturate(1.06);
+}
+
+/* Tables */
+.admin-surface table {
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.admin-surface thead th {
+  background-image: linear-gradient(
+    135deg,
+    rgba(78,148,79, 0.16),
+    rgba(131,189,117, 0.14)
+  );
+  color: #3d7a3e;
+  font-weight: 800;
+  padding: 0.5rem 0.5rem;
+  border-color: #e3edf7;
+  white-space: nowrap;
+}
+
+.admin-surface tbody td {
+  padding: 0.5rem 0.55rem;
+  border-color: #eef3f9;
+  color: #243b53;
+}
+
+.admin-surface tbody tr:nth-child(even) td {
+  background: rgba(248, 251, 255, 0.75);
+}
+
+.admin-surface tbody tr:hover td {
+  background: #f1fbff;
+}
+
+.admin-surface tfoot td {
+  background: #f8fbff;
+  font-weight: 800;
+  color: #0b3b66;
+}
+
+/* Soft glass blocks used by older widgets */
+.admin-surface .BlurEff {
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-radius: 18px;
+}
+
+/* Legacy secondary gradient blocks */
+.admin-surface .btngrdwhite {
+  background: #ffffff;
+  border: 1px solid #e3edf7;
+  border-radius: 16px;
+  color: #0f172a;
+}
+
+.admin-surface .btngrdCnst {
+  background: #f1f5f9;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  color: #334155;
+}
+
+/* ---------------------------------- */
+/* Dark mode                           */
+/* ---------------------------------- */
+[data-theme="dark"] body {
+  background: var(--app-bg);
+  color: var(--app-ink);
+}
+
+[data-theme="dark"] .admin-surface {
+  color: var(--app-ink);
+  background: var(--surface) !important;
+  border-color: var(--border) !important;
+  box-shadow: 0 12px 34px -22px rgba(0, 0, 0, 0.6) !important;
+}
+
+[data-theme="dark"] .ui-card,
+[data-theme="dark"] .ui-card-soft,
+[data-theme="dark"] .admin-surface .ui-card {
+  background: var(--surface-soft) !important;
+  border-color: var(--border) !important;
+  color: var(--app-ink) !important;
+  box-shadow: 0 12px 30px -22px rgba(0, 0, 0, 0.55) !important;
+}
+
+[data-theme="dark"] .bg-white,
+[data-theme="dark"] .bg-slate-50,
+[data-theme="dark"] .bg-slate-50\/70,
+[data-theme="dark"] .bg-white\/90,
+[data-theme="dark"] .bg-white\/80 {
+  background-color: var(--surface-soft) !important;
+}
+
+[data-theme="dark"] .text-slate-900,
+[data-theme="dark"] .text-slate-800,
+[data-theme="dark"] .text-slate-700,
+[data-theme="dark"] .text-\[\#24522b\],
+[data-theme="dark"] .text-\[\#3d7a3e\],
+[data-theme="dark"] .admin-surface h1,
+[data-theme="dark"] .admin-surface h2,
+[data-theme="dark"] .admin-surface h3 {
+  color: var(--app-ink) !important;
+}
+
+[data-theme="dark"] .text-slate-600,
+[data-theme="dark"] .text-slate-500,
+[data-theme="dark"] .text-gray-700,
+[data-theme="dark"] .text-gray-600,
+[data-theme="dark"] .text-gray-500 {
+  color: var(--muted) !important;
+}
+
+[data-theme="dark"] .border-slate-200,
+[data-theme="dark"] .border-slate-100,
+[data-theme="dark"] .border-gray-200,
+[data-theme="dark"] .border-white\/80 {
+  border-color: var(--border) !important;
+}
+
+[data-theme="dark"] .ui-input.input,
+[data-theme="dark"] .ui-input,
+[data-theme="dark"] .admin-surface .inputDesign-2,
+[data-theme="dark"] .admin-surface input,
+[data-theme="dark"] .admin-surface select,
+[data-theme="dark"] .admin-surface textarea,
+[data-theme="dark"] .ui-select .ant-select-selector,
+[data-theme="dark"] .admin-surface .ant-select-selector,
+[data-theme="dark"] .admin-surface .ant-picker {
+  background: #2b2b2b !important;
+  border-color: var(--border) !important;
+  color: var(--app-ink) !important;
+}
+
+[data-theme="dark"] .ui-btn-ghost {
+  background: #2b2b2b;
+  border-color: var(--border);
+  color: var(--app-ink);
+}
+
+[data-theme="dark"] .admin-surface thead th {
+  color: #e5e5e5;
+  border-color: var(--border);
+  background-image: linear-gradient(135deg, rgba(90, 90, 90, 0.35), rgba(70, 70, 70, 0.28));
+}
+
+[data-theme="dark"] .admin-surface tbody td,
+[data-theme="dark"] .admin-surface tfoot td {
+  color: var(--app-ink);
+  border-color: var(--border);
+  background: transparent;
+}
+
+[data-theme="dark"] .admin-surface tbody tr:nth-child(even) td {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+[data-theme="dark"] .admin-surface tbody tr:hover td {
+  background: rgba(255, 255, 255, 0.06);
+}
+
+[data-theme="dark"] .admin-surface .BlurEff {
+  background: rgba(31, 31, 31, 0.88);
+}
+
+[data-theme="dark"] .admin-surface .btngrdwhite,
+[data-theme="dark"] .admin-surface .btngrdCnst {
+  background: var(--surface-soft);
+  border-color: var(--border);
+  color: var(--app-ink);
+}
+
+[data-theme="dark"] .topbar-surface {
+  background: rgba(31, 31, 31, 0.95) !important;
+  border-color: var(--border) !important;
+}
+
+/* ---------------------------------- */
+/* Eye aid (reduce eye strain)         */
+/* ---------------------------------- */
+html[data-eye-aid="on"] body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 2147483647;
+  background: rgba(255, 196, 120, 0.12);
+  mix-blend-mode: multiply;
+}
+
+html[data-eye-aid="on"] #root {
+  filter: saturate(0.92) contrast(0.97);
+}

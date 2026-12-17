@@ -1,0 +1,59 @@
+{
+  "projects": {
+    "default": "eliteartafon"
+  },
+  "targets": {
+    "eliteartafon": {
+      "hosting": {
+        "student": [
+          "dhss-kasdi-merbah"
+        ]
+      }
+    },
+    "278794643707": {
+      "hosting": {
+        "student": [
+          "dhss-kasdi-merbah"
+        ]
+      }
+    },
+    "578860303848": {
+      "hosting": {
+        "student": [
+          "pgp-univ-ghardaia-fll"
+        ]
+      }
+    },
+    "621816693892": {
+      "hosting": {
+        "student": [
+          "pgp-univ-ghardaia-st"
+        ]
+      }
+    }
+  },
+  "etags": {
+    "hadanti": {
+      "extensionInstances": {}
+    },
+    "eliteartafon": {
+      "extensionInstances": {}
+    },
+    "artofonist": {
+      "extensionInstances": {}
+    },
+    "kidhandwriting": {
+      "extensionInstances": {}
+    },
+    "algcare": {
+      "extensionInstances": {}
+    },
+    "mothers-47a92": {
+      "extensionInstances": {}
+    },
+    "bouafiakhaled-neuropsyacademie": {
+      "extensionInstances": {}
+    }
+  },
+  "dataconnectEmulatorConfig": {}
+}

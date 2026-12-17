@@ -1,0 +1,352 @@
+@import url("https://fonts.googleapis.com/css2?family=Alkatra:wght@400;500;600;700&family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Cairo:wght@200;300;400;500;600;700;800;900;1000&family=El+Messiri:wght@400;500;600;700&display=swap");
+
+@import url(https://fonts.googleapis.com/earlyaccess/droidarabicnaskh.css);
+
+@import url(https://fonts.googleapis.com/earlyaccess/thabit.css);
+
+@import url(https://fonts.googleapis.com/earlyaccess/droidarabicnaskh.css);
+/*font-family: 'Droid Arabic Naskh', serif;*/
+
+@import url(https://fonts.googleapis.com/earlyaccess/lateef.css);
+/* font-family: 'Lateef', serif; */
+
+@import url(https://fonts.googleapis.com/earlyaccess/scheherazade.css);
+/*font-family: 'Scheherazade', serif;*/
+
+@import url(https://fonts.googleapis.com/earlyaccess/thabit.css);
+/* font-family: 'Thabit', serif; */
+
+html {
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+  font-family: Seravek, "Gill Sans Nova", Ubuntu, Calibri, "DejaVu Sans",
+    source-sans-pro, sans-serif;
+  /*
+  -webkit-user-select: none; /* Safari */
+  /* -moz-user-select: none;  Firefox */
+  /*  -ms-user-select: none;  Internet Explorer/Edge 
+    user-select: none;*/
+}
+.Gothic {
+  font-family: Seravek, "Gill Sans Nova", Ubuntu, Calibri, "DejaVu Sans",
+    source-sans-pro, sans-serif;
+}
+.Amiri {
+  font-family: "Amiri", serif;
+}
+.Thabit {
+  font-family: "Thabit", serif;
+}
+.Lateef {
+  font-family: "Lateef", serif;
+}
+
+.no-zoom {
+  touch-action: manipulation; /* Prevents pinch-zooming */
+  user-select: none; /* Prevents text selection */
+  touch-action: none; /* Prevents other touch actions */
+}
+
+.Background {
+  -webkit-background-size: cover;
+  -moz-background-size: cover;
+  -o-background-size: cover;
+  background-size: cover;
+  filter: blur(1px);
+}
+
+.input-h {
+  font-size: 1rem;
+  font-weight: 900;
+  color: white;
+}
+
+.inputDesign-2 {
+  width: 100%;
+  box-sizing: border-box;
+  border: 0.2px solid black;
+  border-radius: 0.25rem;
+  font-size: 1rem;
+  background-color: white;
+  background-position: 10px 10px;
+  background-repeat: no-repeat;
+  transition: width 0.4s ease-in-out;
+}
+
+.BlurEff {
+  /* From https://css.glass */
+  background: rgba(74, 255, 255, 0.542);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+/* In your global CSS file or a custom CSS file */
+.hide-scrollbar {
+  -ms-overflow-style: none; /* Internet Explorer 10+ */
+  scrollbar-width: none; /* Firefox */
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none; /* Safari and Chrome */
+}
+
+/* Apply to the elements that should not block mouse events */
+.pointer-events-none {
+  pointer-events: none;
+}
+
+/* Apply to the elements that should receive mouse events */
+.pointer-events-auto {
+  pointer-events: auto;
+}
+.SelectElementForLinking:hover {
+  pointer-events: none;
+}
+
+.blob-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.blob-wrapper {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.blob-svg {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  clip-path: url(#blob-clip); /* Use clip-path to define the shape */
+}
+
+.blob-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  clip-path: url(#blob-clip); /* Apply the same clip-path */
+}
+.LoginGradiant {
+  background: rgb(98, 210, 162);
+  background: linear-gradient(
+    0deg,
+    rgba(98, 210, 162, 1) 32%,
+    rgba(39, 115, 83, 1) 100%
+  );
+}
+
+.BackgroundPattern {
+  background-color: #e5e5f7;
+  opacity: 0.4;
+  background-image: repeating-radial-gradient(
+      circle at 0 0,
+      transparent 0,
+      #e5e5f7 10px
+    ),
+    repeating-linear-gradient(#ffffff55, #ffffff);
+}
+
+.GlassEffect {
+  /* From https://css.glass */
+  background: rgba(44, 186, 255, 0.2);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(25px);
+  -webkit-backdrop-filter: blur(5px);
+}
+
+/* For WebKit browsers (Chrome, Safari) */
+.scrollbar-custom::-webkit-scrollbar {
+  width: 0.25rem; /* Width of the scrollbar */
+}
+
+.scrollbar-custom::-webkit-scrollbar-thumb {
+  background-color: #fdf8f9; /* Pink color for the scrollbar thumb */
+  border-radius: 9999px; /* Optional: Makes the scrollbar thumb rounded */
+}
+
+/* For Firefox */
+.scrollbar-custom {
+  scrollbar-width: auto; /* Set the scrollbar width */
+  scrollbar-color: #ff5ef0e0 transparent; /* Thumb color and track color */
+}
+
+.KidFont {
+  font-family: "Caveat", cursive;
+}
+
+.lds-ripple,
+.lds-ripple div {
+  box-sizing: border-box;
+}
+.lds-ripple {
+  display: inline-block;
+  position: relative;
+  width: 80px;
+  height: 80px;
+}
+.lds-ripple div {
+  position: absolute;
+  border: 4px solid currentColor;
+  opacity: 1;
+  border-radius: 50%;
+  animation: lds-ripple 1s cubic-bezier(0, 0.2, 0.8, 1) infinite;
+}
+.lds-ripple div:nth-child(2) {
+  animation-delay: -0.5s;
+}
+@keyframes lds-ripple {
+  0% {
+    top: 36px;
+    left: 36px;
+    width: 8px;
+    height: 8px;
+    opacity: 0;
+  }
+  4.9% {
+    top: 36px;
+    left: 36px;
+    width: 8px;
+    height: 8px;
+    opacity: 0;
+  }
+  5% {
+    top: 36px;
+    left: 36px;
+    width: 8px;
+    height: 8px;
+    opacity: 1;
+  }
+  100% {
+    top: 0;
+    left: 0;
+    width: 80px;
+    height: 80px;
+    opacity: 0;
+  }
+}
+
+.SimpleGlass {
+  /* From https://css.glass */
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+}
+
+.Pattern {
+  background-image: linear-gradient(
+    to right bottom,
+    #ffffff,
+    #e9eaf9,
+    #ced8f3,
+    #adc7ed,
+    #84b7e6
+  );
+}
+
+.Pattern2 {
+  background-image: linear-gradient(
+    to right bottom,
+    #ffffff,
+    #e9eaf9,
+    #ced8f3,
+    #adc7ed,
+    #84b7e6
+  );
+}
+
+.DeleteConf {
+  /* From https://css.glass */
+  background: rgba(255, 80, 80, 0.4);
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  border: 1px solid rgba(255, 80, 80, 0.3);
+}
+.grad {
+  background: rgb(255, 190, 188);
+  background: linear-gradient(
+    0deg,
+    rgba(255, 190, 188, 1) 35%,
+    rgba(255, 190, 188, 0) 100%
+  );
+}
+
+.btngrd {
+  background: rgb(166, 209, 249);
+  background: linear-gradient(
+    34deg,
+    rgba(166, 209, 249, 1) 36%,
+    rgba(0, 108, 208, 1) 100%
+  );
+}
+
+.btngrdwhite {
+  background: rgb(194, 218, 240);
+  background: linear-gradient(
+    27deg,
+    rgba(194, 218, 240, 1) 0%,
+    rgba(255, 255, 255, 1) 49%
+  );
+}
+
+.btngrdCnst {
+  background: rgb(181, 181, 181);
+  background: linear-gradient(
+    34deg,
+    rgba(181, 181, 181, 1) 36%,
+    rgba(91, 90, 90, 1) 100%
+  );
+}
+
+.boxgrd {
+  background-image: linear-gradient(
+    to right top,
+    #ffffff,
+    #f8f8ff,
+    #eef3ff,
+    #e1edff,
+    #d2e9ff
+  );
+}
+.CardGrd {
+  background: rgb(249, 249, 249);
+  background: linear-gradient(
+    0deg,
+    rgba(249, 249, 249, 1) 21%,
+    rgba(249, 249, 249, 0.25) 100%
+  );
+}
+.pdf {
+  background: rgb(72, 152, 224);
+  background: linear-gradient(
+    17deg,
+    rgba(72, 152, 224, 1) 3%,
+    rgba(255, 161, 163, 1) 100%
+  );
+}
+.texteditor {
+  background: rgb(72, 152, 224);
+  background: linear-gradient(
+    17deg,
+    rgba(72, 152, 224, 1) 3%,
+    rgba(81, 255, 84, 1) 100%
+  );
+}
+
+.input {
+  padding: 4px;
+  border: none;
+  border-radius: 4px;
+  box-shadow: 2px 2px 7px 0 rgb(0, 0, 0, 0.2);
+  outline: none;
+  color: dimgray;
+  background-color: rgb(233, 233, 243);
+}
+
+.input:invalid {
+  animation: justshake 0.3s forwards;
+  color: red;
+}

@@ -1,0 +1,5 @@
+{
+  "origin": ["https://your-production-domain.com"],
+  "method": ["GET", "HEAD"],
+  "maxAgeSeconds": 3600
+}

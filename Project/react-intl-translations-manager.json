@@ -1,0 +1,15 @@
+{
+  "messagesDirectory": "./local/extractedMessages",
+  "translationsDirectory": "./local",
+  "languages": ["en", "fr", "ar"],
+  "whitelist": ["src/**/*.{js,jsx}"],
+  "defaultLanguage": "en",
+  "sortKeys": true,
+  "cleanKeys": true,
+  "pseudoLocale": false,
+  "failOnWarnings": false,
+  "detectDuplicateIds": true,
+  "sortTranslations": true,
+  "createOldCatalog": true,
+  "indentation": 2
+}
