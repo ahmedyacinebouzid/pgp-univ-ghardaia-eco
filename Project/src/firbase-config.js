@@ -4,13 +4,13 @@ import { getStorage } from "firebase/storage";
 import { getAuth } from "firebase/auth";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyDcXP9r3_4EOL9x6EmINAPG-xcdu2mPHfw",
-  authDomain: "pgp-univ-ghardaia-st.firebaseapp.com",
-  projectId: "pgp-univ-ghardaia-st",
-  storageBucket: "pgp-univ-ghardaia-st.firebasestorage.app",
-  messagingSenderId: "621816693892",
-  appId: "1:621816693892:web:764717d33aedbe8aad2ed1",
-  measurementId: "G-K8G7VCT6J7",
+  apiKey: "AIzaSyDLIHH4eRL04SRgNat7co3ImyHw1zC-M0g",
+  authDomain: "pgp-univ-ghardaia-eco.firebaseapp.com",
+  projectId: "pgp-univ-ghardaia-eco",
+  storageBucket: "pgp-univ-ghardaia-eco.firebasestorage.app",
+  messagingSenderId: "801199320451",
+  appId: "1:801199320451:web:600be0227bd53557945ab6",
+  measurementId: "G-HV0XW8J5YW",
 };
 
 // Initialize Firebase
